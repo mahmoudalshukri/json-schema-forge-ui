@@ -34,11 +34,11 @@ export default function Home() {
 
     try {
       // Parse JSON input
-      let samples: any[];
+      let samples: unknown[];
       try {
         const parsed = JSON.parse(jsonInput);
         samples = Array.isArray(parsed) ? parsed : [parsed];
-      } catch (e) {
+      } catch {
         throw new Error("Invalid JSON input. Please check your syntax.");
       }
 
