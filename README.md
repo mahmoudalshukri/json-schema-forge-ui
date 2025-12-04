@@ -78,7 +78,7 @@ If you deploy your backend, update the URL inside the fetch request in:
 
 🧩 Related Repositories
 🔙 Backend API
-https://github.com/YOUR_USERNAME/json-schema-forge-api
+https://github.com/mahmoudalshukri/json-schema-forge-api
 
 🤝 Contributing
 Contributions are welcome!
